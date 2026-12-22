@@ -7,11 +7,6 @@ table DimTime
 		summarizeBy: none
 		sourceColumn: [Value]
 
-		variation Variation
-			isDefault
-			relationship: c709c993-cf36-4cec-844c-fbcd83ea4d3b
-			defaultHierarchy: LocalDateTable_cfad0dc0-a858-4287-a0dc-71b640d6ef15.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition DimTime = calculated

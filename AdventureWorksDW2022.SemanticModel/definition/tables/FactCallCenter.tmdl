@@ -124,11 +124,6 @@ table FactCallCenter
 		summarizeBy: none
 		sourceColumn: Date
 
-		variation Variation
-			isDefault
-			relationship: cef90687-9c65-492d-9829-5a13c9a2a5af
-			defaultHierarchy: LocalDateTable_a0c11a5a-9fac-4ed1-bf9f-cf9a61dcec00.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition FactCallCenter = m

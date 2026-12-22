@@ -75,11 +75,6 @@ table vTargetMail
 		summarizeBy: none
 		sourceColumn: BirthDate
 
-		variation Variation
-			isDefault
-			relationship: 4d4414fa-1093-4680-aba5-c97e19ab704b
-			defaultHierarchy: LocalDateTable_d754f789-4dbc-4254-8be3-364df5f9204b.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -240,11 +235,6 @@ table vTargetMail
 		lineageTag: 17d68417-bffe-47ae-9440-9a41f94b002d
 		summarizeBy: none
 		sourceColumn: DateFirstPurchase
-
-		variation Variation
-			isDefault
-			relationship: 82289c0f-9a6d-4989-8e79-0e8d65371bd0
-			defaultHierarchy: LocalDateTable_471af91d-6b37-46b4-b53d-d94340627ec5.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 

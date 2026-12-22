@@ -72,11 +72,6 @@ table FactFinance
 		summarizeBy: none
 		sourceColumn: Date
 
-		variation Variation
-			isDefault
-			relationship: f4d341a2-bfc1-4f7a-bd88-bf8c172334b1
-			defaultHierarchy: LocalDateTable_2d7f26a5-79c7-47a0-8785-b044bb40aa20.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition FactFinance = m

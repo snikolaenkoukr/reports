@@ -46,11 +46,6 @@ table FactCurrencyRate
 		summarizeBy: none
 		sourceColumn: Date
 
-		variation Variation
-			isDefault
-			relationship: ddf9fdde-10fe-4b66-b524-e62e218488c1
-			defaultHierarchy: LocalDateTable_2f04be91-eac7-4e3b-a8cd-daa98620f67e.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition FactCurrencyRate = m

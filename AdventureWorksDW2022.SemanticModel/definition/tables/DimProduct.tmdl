@@ -281,11 +281,6 @@ table DimProduct
 		summarizeBy: none
 		sourceColumn: StartDate
 
-		variation Variation
-			isDefault
-			relationship: cc5a4316-37b9-46c5-a82f-1c12652c8b20
-			defaultHierarchy: LocalDateTable_f64a3cd3-3954-4bed-abc9-9402b7bf47ae.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column EndDate
@@ -294,11 +289,6 @@ table DimProduct
 		lineageTag: aba79b12-2e93-4b25-9973-2108472b5554
 		summarizeBy: none
 		sourceColumn: EndDate
-
-		variation Variation
-			isDefault
-			relationship: e1fea3c3-78fa-4960-9e68-99454df638ef
-			defaultHierarchy: LocalDateTable_6f704475-414f-40cb-849c-a11ffcc33191.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
@@ -390,14 +380,35 @@ table DimProduct
 
 		annotation SummarizationSetBy = Automatic
 
+	column ImageBase64
+		dataType: string
+		lineageTag: 04f8912e-8f3a-4e81-93fd-d9e2e1ab367e
+		summarizeBy: none
+		sourceColumn: ImageBase64
+
+		annotation SummarizationSetBy = Automatic
+
+	column ImageDAX =
+			
+			"data:image/gif;base64," & DimProduct[ImageBase64]
+		lineageTag: 6723f69d-6f5a-403d-a209-cd10d8df5d02
+		dataCategory: ImageUrl
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
 	partition DimProduct = m
 		mode: import
 		source =
 				let
 				    Source = Sql.Database(ServerName, DBName),
-				    dbo_DimProduct = Source{[Schema="dbo",Item="DimProduct"]}[Data]
+				    dbo_DimProduct = Source{[Schema="dbo",Item="DimProduct"]}[Data],
+				    #"Added Custom3" = Table.AddColumn(dbo_DimProduct, "ImageBase64", each if [LargePhoto] = null then null
+				else Binary.ToText([LargePhoto], BinaryEncoding.Base64))
 				in
-				    dbo_DimProduct
+				    #"Added Custom3"
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
 

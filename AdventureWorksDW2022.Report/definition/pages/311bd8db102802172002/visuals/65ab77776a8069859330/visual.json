@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "65ab77776a8069859330",
   "position": {
     "x": 403.53475041796037,
@@ -83,6 +83,19 @@
                     }
                   },
                   "Property": "Dynamic title expanded"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualTooltip": [
+        {
+          "properties": {
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'44d1b5e911770332ccc6'"
                 }
               }
             }

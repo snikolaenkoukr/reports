@@ -69,11 +69,6 @@ table FactSurveyResponse
 		summarizeBy: none
 		sourceColumn: Date
 
-		variation Variation
-			isDefault
-			relationship: 30f140fa-bb5e-43cc-addd-748196483c25
-			defaultHierarchy: LocalDateTable_a8311d3a-4860-4274-88ea-65e767a14af7.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition FactSurveyResponse = m

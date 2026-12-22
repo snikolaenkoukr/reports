@@ -26,11 +26,6 @@ table NewFactCurrencyRate
 		summarizeBy: none
 		sourceColumn: CurrencyDate
 
-		variation Variation
-			isDefault
-			relationship: 061f45ce-0601-4d16-a22a-f2a15a47c655
-			defaultHierarchy: LocalDateTable_4dfc41f1-4723-40af-b57d-029949af0dc1.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

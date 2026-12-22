@@ -64,11 +64,6 @@ table FactSalesQuota
 		summarizeBy: none
 		sourceColumn: Date
 
-		variation Variation
-			isDefault
-			relationship: 6f594dbb-9a43-4680-9eec-143cccc926da
-			defaultHierarchy: LocalDateTable_a5fcd79b-dfb8-42b7-b1f0-8888d49388c3.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition FactSalesQuota = m

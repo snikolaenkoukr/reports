@@ -12,7 +12,7 @@ table FactInternetSales
 	measure 'Total Sales' =
 			
 			SUMX ( FactInternetSales, FactInternetSales[SalesAmount] )
-		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
 		lineageTag: a194f60a-a9e9-42ac-acf5-ca1e37bb6f14
 
 		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
@@ -432,6 +432,13 @@ table FactInternetSales
 		formatString: 0
 		lineageTag: e36cc0de-4396-402e-9309-7e4f15a6d5fd
 
+	measure 'Total Sales Forecast' =
+			
+			[Total Sales] * [Sales Forecast Percentage Value]
+		lineageTag: 00ee7eb5-64f1-4166-b44f-45602189f932
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	column ProductKey
 		dataType: int64
 		formatString: 0
@@ -659,11 +666,6 @@ table FactInternetSales
 		summarizeBy: none
 		sourceColumn: OrderDate
 
-		variation Variation
-			isDefault
-			relationship: 4b552057-6b84-46e2-93cf-fb00ff6c88ab
-			defaultHierarchy: LocalDateTable_6d935cf1-c500-454f-b2d7-04c21a075130.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column DueDate
@@ -673,11 +675,6 @@ table FactInternetSales
 		summarizeBy: none
 		sourceColumn: DueDate
 
-		variation Variation
-			isDefault
-			relationship: e4cf34cb-2c98-4f3d-b4b4-f0ae4415c03b
-			defaultHierarchy: LocalDateTable_99278281-55c1-4f68-92ae-0d51683a1c52.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column ShipDate
@@ -686,11 +683,6 @@ table FactInternetSales
 		lineageTag: 8f3c9b76-629c-46a0-bf1d-89d667e1b829
 		summarizeBy: none
 		sourceColumn: ShipDate
-
-		variation Variation
-			isDefault
-			relationship: 5bcfdbf1-e79b-46c7-93da-ff27612265ba
-			defaultHierarchy: LocalDateTable_76913db3-ce55-4d48-9675-6d2c470b90ea.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 

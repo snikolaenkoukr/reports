@@ -63,11 +63,6 @@ table vTimeSeries
 		summarizeBy: none
 		sourceColumn: ReportingDate
 
-		variation Variation
-			isDefault
-			relationship: 02c865fd-7336-4486-9605-847e9022bec7
-			defaultHierarchy: LocalDateTable_96174180-2ad8-4a33-85b7-ec5c0662e6b3.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	partition vTimeSeries = m
