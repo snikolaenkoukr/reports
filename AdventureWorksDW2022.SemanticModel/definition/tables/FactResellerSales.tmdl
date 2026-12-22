@@ -237,11 +237,6 @@ table FactResellerSales
 		summarizeBy: none
 		sourceColumn: OrderDate
 
-		variation Variation
-			isDefault
-			relationship: 78aef152-d536-4696-aca3-c4d57d038369
-			defaultHierarchy: LocalDateTable_2762bbe4-f680-42c4-9b74-25a5a8a23c64.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column DueDate
@@ -251,11 +246,6 @@ table FactResellerSales
 		summarizeBy: none
 		sourceColumn: DueDate
 
-		variation Variation
-			isDefault
-			relationship: 86e9fb76-b1a4-4e6b-abd2-1202d393b920
-			defaultHierarchy: LocalDateTable_1dc7adfc-9f97-4643-853f-ba3961ffc8f9.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column ShipDate
@@ -264,11 +254,6 @@ table FactResellerSales
 		lineageTag: 9e1ac32d-69bf-42a9-9234-dd37204924a1
 		summarizeBy: none
 		sourceColumn: ShipDate
-
-		variation Variation
-			isDefault
-			relationship: 64d2bd46-a3c5-4f2b-9d59-181c446b9e2a
-			defaultHierarchy: LocalDateTable_f54580b0-a251-4f60-b166-65930ce7ab7e.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 

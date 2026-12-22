@@ -75,11 +75,6 @@ table DimCustomer
 		summarizeBy: none
 		sourceColumn: BirthDate
 
-		variation Variation
-			isDefault
-			relationship: a90a7cf6-4613-4d9f-8d05-fda9f4478364
-			defaultHierarchy: LocalDateTable_e3de20d6-1ab7-4d32-9f60-ea92ffb7e89f.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -241,11 +236,6 @@ table DimCustomer
 		summarizeBy: none
 		sourceColumn: DateFirstPurchase
 
-		variation Variation
-			isDefault
-			relationship: f340f968-a6cc-4134-8369-1ee80c2eab21
-			defaultHierarchy: LocalDateTable_46f23e5b-5538-491b-b84b-ec40a044a56b.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -268,4 +258,6 @@ table DimCustomer
 				    dbo_DimCustomer
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
 

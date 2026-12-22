@@ -40,11 +40,6 @@ table FactProductInventory
 		summarizeBy: none
 		sourceColumn: MovementDate
 
-		variation Variation
-			isDefault
-			relationship: bede9d0b-72b5-480f-9adf-1415ab3f4af5
-			defaultHierarchy: LocalDateTable_03f7ab07-1bbc-4fac-8391-5ee4ff8d0dab.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date

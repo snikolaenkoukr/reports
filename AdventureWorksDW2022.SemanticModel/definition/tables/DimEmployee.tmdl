@@ -92,11 +92,6 @@ table DimEmployee
 		summarizeBy: none
 		sourceColumn: HireDate
 
-		variation Variation
-			isDefault
-			relationship: fe890db5-5a89-43ae-bb52-282d3283ccc2
-			defaultHierarchy: LocalDateTable_f877ee3d-1373-4140-8b72-aeb611c0d469.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -107,11 +102,6 @@ table DimEmployee
 		lineageTag: e10dc011-bda1-4e9b-af2f-f54449453cb2
 		summarizeBy: none
 		sourceColumn: BirthDate
-
-		variation Variation
-			isDefault
-			relationship: d5c954e0-af6d-4e8d-835c-3b0805c68e14
-			defaultHierarchy: LocalDateTable_5d275232-8bdc-4385-8e45-457c580ea4d2.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
@@ -253,11 +243,6 @@ table DimEmployee
 		summarizeBy: none
 		sourceColumn: StartDate
 
-		variation Variation
-			isDefault
-			relationship: 6e2d0e85-91cb-4b84-b994-8675d4683a51
-			defaultHierarchy: LocalDateTable_106bd742-21a9-45cc-ad7e-467cad4c012e.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -268,11 +253,6 @@ table DimEmployee
 		lineageTag: 6fb7b918-6099-43d8-b302-f5b18e9462aa
 		summarizeBy: none
 		sourceColumn: EndDate
-
-		variation Variation
-			isDefault
-			relationship: c4b44f80-7278-4ff9-b69c-6ed7ca21470c
-			defaultHierarchy: LocalDateTable_210ac8cc-3c11-45a6-b75e-43eb7a182603.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 

@@ -1,0 +1,29 @@
+table 'Sales Forecast Percentage'
+	lineageTag: 2b09fc5c-1f9d-4f06-981e-772662b3e731
+
+	measure 'Sales Forecast Percentage Value' = SELECTEDVALUE('Sales Forecast Percentage'[Sales Forecast Percentage], 1)
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
+		lineageTag: 4a7cc46c-c759-411e-98c6-b9252d19f803
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
+
+	column 'Sales Forecast Percentage'
+		lineageTag: cce97689-0d06-4ca9-a4e0-a16935b89fb1
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Sales Forecast Percentage' = calculated
+		mode: import
+		source = GENERATESERIES(CURRENCY(1), CURRENCY(1.5), CURRENCY(0.05))
+
+	annotation PBI_Id = a18bb658f3e94ea3bed09d3ddf1ad745
+

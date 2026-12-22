@@ -108,11 +108,6 @@ table DimPromotion
 		summarizeBy: none
 		sourceColumn: StartDate
 
-		variation Variation
-			isDefault
-			relationship: 643d4510-d706-45ab-8863-31dc6ce879b3
-			defaultHierarchy: LocalDateTable_a96b0c8a-4de2-46db-9c71-1db6c166d66d.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column EndDate
@@ -121,11 +116,6 @@ table DimPromotion
 		lineageTag: 70ed4367-4215-445d-9c6e-f96315f41407
 		summarizeBy: none
 		sourceColumn: EndDate
-
-		variation Variation
-			isDefault
-			relationship: 27f14f4f-6c02-4a22-9803-9438487f200f
-			defaultHierarchy: LocalDateTable_91dd00aa-9172-4037-90f3-8da8ef4c5570.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 

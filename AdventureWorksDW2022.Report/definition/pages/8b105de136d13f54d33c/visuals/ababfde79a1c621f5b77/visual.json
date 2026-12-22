@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
   "name": "ababfde79a1c621f5b77",
   "position": {
     "x": 335.05612610460952,
@@ -14,21 +14,6 @@
       "queryState": {
         "Category": {
           "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "DimGeography"
-                    }
-                  },
-                  "Property": "City"
-                }
-              },
-              "queryRef": "DimGeography.City",
-              "nativeQueryRef": "City",
-              "active": true
-            },
             {
               "field": {
                 "Column": {
@@ -69,33 +54,35 @@
         "sort": [
           {
             "field": {
-              "Column": {
+              "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "DimGeography"
+                    "Entity": "FactInternetSales"
                   }
                 },
-                "Property": "City"
+                "Property": "Total Sales"
               }
             },
-            "direction": "Ascending"
-          },
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "DimProduct"
-                  }
-                },
-                "Property": "ModelName"
-              }
-            },
-            "direction": "Ascending"
+            "direction": "Descending"
           }
         ],
         "isDefaultSort": true
       }
+    },
+    "visualContainerObjects": {
+      "visualTooltip": [
+        {
+          "properties": {
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'44d1b5e911770332ccc6'"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   }

@@ -49,11 +49,6 @@ table ProspectiveBuyer
 		summarizeBy: none
 		sourceColumn: BirthDate
 
-		variation Variation
-			isDefault
-			relationship: 1e572208-0180-4fdc-b842-74ded60fb969
-			defaultHierarchy: LocalDateTable_12cb9ca2-a76b-4a15-b35b-3c3ac05f899e.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 	column MaritalStatus

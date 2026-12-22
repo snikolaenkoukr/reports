@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "4833e091de580e0bb843",
+  "position": {
+    "x": 9.95167777987744,
+    "y": 289.84261533893044,
+    "z": 1,
+    "height": 279.890937559053,
+    "width": 1270.0828766568582,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "rdlVisual",
+    "query": {
+      "queryState": {
+        "parameterValues": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimProduct"
+                    }
+                  },
+                  "Property": "EnglishProductName"
+                }
+              },
+              "queryRef": "DimProduct.EnglishProductName",
+              "nativeQueryRef": "EnglishProductName"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "reportInfo": [
+        {
+          "properties": {
+            "reference": {
+              "kind": "ItemLocation",
+              "byReference": {
+                "itemId": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'4974f173-28f8-4aef-8d15-7fe4a7feba41'"
+                    }
+                  }
+                },
+                "workspaceId": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'3175175a-d92a-40a5-90d9-d27fb792507d'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "parameterMapping": [
+        {
+          "properties": {
+            "mappings": {
+              "expr": {
+                "Literal": {
+                  "Value": "'[{\"paramName\":\"Param_DimProduct_EnglishProductName\",\"fieldName\":\"DimProduct.EnglishProductName\",\"fieldDisplayName\":\"EnglishProductName\",\"isMultiValue\":true}]'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "autoFilter": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

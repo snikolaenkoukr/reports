@@ -50,11 +50,6 @@ table DimDate
 		summarizeBy: none
 		sourceColumn: FullDateAlternateKey
 
-		variation Variation
-			isDefault
-			relationship: 80e59a87-6c1a-4f26-a613-6c713b5e0398
-			defaultHierarchy: LocalDateTable_c2839dd2-5df2-48ec-a2cf-5183a3945682.'Date Hierarchy'
-
 		annotation SummarizationSetBy = Automatic
 
 		annotation UnderlyingDateTimeDataType = Date
@@ -216,4 +211,6 @@ table DimDate
 				    dbo_DimDate
 
 	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
 
